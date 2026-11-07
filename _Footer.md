@@ -1,0 +1,1 @@
+Tempo Karaoke · [GitHub](https://github.com/itsbuyru-bit/Tempo-Karaoke) · [Releases](https://github.com/itsbuyru-bit/Tempo-Karaoke/releases) · [MIT license](https://github.com/itsbuyru-bit/Tempo-Karaoke/blob/main/LICENSE)
